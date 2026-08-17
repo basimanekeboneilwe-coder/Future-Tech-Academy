@@ -1,0 +1,388 @@
+/* =========================
+   GENERAL SETTINGS
+   ========================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f7fa;
+    color: #333;
+}
+
+
+/* =========================
+   NAVIGATION BAR
+   ========================= */
+
+nav {
+    background-color: #1e3a5f;
+    padding: 20px;
+    text-align: center;
+}
+
+nav h2 {
+    color: white;
+    margin: 0 0 15px 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ff6b35;
+}
+
+
+/* =========================
+   HOME PAGE
+   ========================= */
+
+.hero {
+    background-image: url("../images/background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    min-height: 600px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: white;
+
+    padding: 40px 20px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin: 10px;
+}
+
+.hero p {
+    font-size: 22px;
+}
+
+
+/* Home Button */
+
+.button {
+    display: inline-block;
+    background-color: #ff6b35;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.button:hover {
+    background-color: #ff914d;
+}
+
+
+/* =========================
+   ABOUT PAGE
+   ========================= */
+
+.about {
+    padding: 60px 20px;
+    text-align: center;
+    max-width: 900px;
+    margin: auto;
+}
+
+.about h1 {
+    font-size: 40px;
+    color: #1e3a5f;
+}
+
+.about h2 {
+    color: #ff6b35;
+    margin-top: 40px;
+}
+
+.about p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+
+/* =========================
+   SERVICES PAGE
+   ========================= */
+
+.services {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.services h1 {
+    font-size: 40px;
+    color: #1e3a5f;
+    margin-bottom: 30px;
+}
+
+.course {
+    background-color: white;
+    padding: 30px;
+    margin: 20px auto;
+    max-width: 800px;
+
+    border-radius: 10px;
+
+    box-shadow: 0 2px 8px #ccc;
+}
+
+.course h2 {
+    color: #1e3a5f;
+    font-size: 28px;
+}
+
+.course p {
+    font-size: 17px;
+    line-height: 1.5;
+}
+
+.course strong {
+    color: #333;
+}
+
+.course a {
+    display: inline-block;
+    background-color: #ff6b35;
+    color: white;
+    padding: 10px 20px;
+
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.course a:hover {
+    background-color: #ff914d;
+}
+
+
+/* =========================
+   ENQUIRY PAGE
+   ========================= */
+
+.enquiry {
+    padding: 50px 20px;
+    max-width: 700px;
+    margin: auto;
+}
+
+.enquiry h1 {
+    text-align: center;
+    font-size: 40px;
+    color: #1e3a5f;
+}
+
+.enquiry p {
+    text-align: center;
+    font-size: 18px;
+}
+
+
+/* Form */
+
+form {
+    display: flex;
+    flex-direction: column;
+    margin-top: 30px;
+
+    background-color: white;
+    padding: 30px;
+
+    border-radius: 10px;
+
+    box-shadow: 0 2px 8px #ccc;
+}
+
+form label {
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+form input,
+form select,
+form textarea {
+    width: 100%;
+    padding: 12px;
+
+    border: 1px solid #ccc;
+    border-radius: 5px;
+
+    font-size: 16px;
+}
+
+form textarea {
+    resize: vertical;
+}
+
+form button {
+    margin-top: 20px;
+    padding: 12px;
+
+    background-color: #ff6b35;
+    color: white;
+
+    border: none;
+    border-radius: 5px;
+
+    font-size: 16px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #ff914d;
+}
+
+
+/* =========================
+   CONTACT PAGE
+   ========================= */
+
+.contact {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.contact h1 {
+    font-size: 40px;
+    color: #1e3a5f;
+}
+
+.contact > p {
+    font-size: 18px;
+}
+
+
+/* Locations */
+
+.location-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+
+    margin-top: 40px;
+
+    flex-wrap: wrap;
+}
+
+.location {
+    background-color: white;
+
+    padding: 25px;
+
+    width: 300px;
+
+    border-radius: 10px;
+
+    box-shadow: 0 2px 8px #ccc;
+}
+
+.location h2 {
+    color: #ff6b35;
+}
+
+.location p {
+    line-height: 1.5;
+}
+
+
+/* Contact Details */
+
+.contact-details {
+    max-width: 700px;
+
+    margin: 40px auto 0;
+
+    padding: 30px;
+
+    background-color: white;
+
+    border-radius: 10px;
+
+    box-shadow: 0 2px 8px #ccc;
+}
+
+.contact-details h2 {
+    color: #1e3a5f;
+}
+
+
+/* =========================
+   FOOTER
+   ========================= */
+
+footer {
+    background-color: #1e3a5f;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 20px;
+
+    margin-top: 40px;
+}
+
+
+/* =========================
+   MOBILE RESPONSIVE DESIGN
+   ========================= */
+
+@media screen and (max-width: 600px) {
+
+    nav {
+        padding: 15px;
+    }
+
+    nav a {
+        display: block;
+        margin: 10px;
+    }
+
+    .hero {
+        min-height: 500px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero p {
+        font-size: 18px;
+    }
+
+    .about h1,
+    .services h1,
+    .enquiry h1,
+    .contact h1 {
+        font-size: 32px;
+    }
+
+    .course {
+        width: 100%;
+    }
+
+    .location {
+        width: 100%;
+    }
+
+}
